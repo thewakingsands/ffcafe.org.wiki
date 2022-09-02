@@ -1,0 +1,1 @@
+See <https://github.com/thewakingsands/wakingsands.com/wiki/InteractiveMap>
